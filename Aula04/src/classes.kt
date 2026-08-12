@@ -1,9 +1,9 @@
 class Pessoa(val nome: String, val idade: Int) {
     init {
-        println("Pessoa $nome criada com sucesso!")
+        println(".Pessoa $nome criada com sucesso!")
     }
 
-    constructor(): this("Pessoa Vazia", 0)
+    constructor(): this(".Pessoa Vazia", 0)
 
     companion object{
         fun fazAlgo(){
@@ -19,7 +19,7 @@ class Pessoa(val nome: String, val idade: Int) {
 
 open class Animal(val nome: String) {
    open fun fazSom(){
-        println("Animal fez um som")
+        println(".Animal fez um som")
     }
 }
 

@@ -8,6 +8,6 @@ fun sub(a: Int, b: Int) = a - b
 
 fun main(){
     println(soma(2,3))
-    bemvindo("soma")
+    bemvindo(".soma")
     println(sub(2,3))
 }

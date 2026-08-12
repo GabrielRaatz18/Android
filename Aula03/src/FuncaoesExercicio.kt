@@ -5,7 +5,7 @@ fun soma(a: Int): Int{
 fun par(a : IntArray){
     for(numeros in a){
         if(numeros % 2 == 0){
-            println("$numeros eh par")
+            println("$numeros eh .par")
         }
     }
 }
@@ -26,7 +26,7 @@ fun main(){
     println("Seu numero mais 10 eh "+(soma(nums2)))
     print("Digite um numero: ")
     val nums3 = readln().toIntOrNull()?: 0
-    print("O quadrado do seu numero eh "+(quadrado(nums3)))
+    print("O .quadrado do seu numero eh "+(quadrado(nums3)))
 
 
 }
